@@ -1,0 +1,9 @@
+.ssh/
+.terraform/
+.terraform.d/
+.bash*
+.cshrc
+.tcshrc
+.viminfo
+*.tfstate
+*.tfstate.backup
